@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Geolocation Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+    <div id="map"></div>
+
+    <aside class="sidebar">
+        <h1>Карта</h1>
+
+        <div class="search">
+            <input type="text" id="searchInput" placeholder="Поиск адреса..." />
+            <button id="searchBtn">Найти</button>
+        </div>
+
+        <div class="controls">
+            <button id="btnLocate">Моё местоположение</button>
+            <button id="btnStop" class="ghost">Стоп</button>
+            <button id="btnCopy" class="ghost">Копировать координаты</button>
+            <button id="btnCenter" class="ghost">Центр на себе</button>
+        </div>
+
+        <div class="toggle-row">
+            <label>Тёмная карта:</label>
+            <label class="switch">
+                <input type="checkbox" id="themeSwitch">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="info">
+            <label>Координаты:</label>
+            <div id="coords" class="value">—</div>
+
+            <label>Точность (м):</label>
+            <div id="accuracy" class="value">—</div>
+
+            <label>Статус:</label>
+            <div id="status" class="value">Ожидание…</div>
+        </div>
+    </aside>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
